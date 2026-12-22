@@ -62,23 +62,23 @@
 <div class="card">
   <h1>Privacy Policy</h1>
   <div class="subtitle">GymLock Android App</div>
-  <span class="badge">Effective: October 2026</span>
+  <span class="badge">Effective: December 22, 2026</span>
 
   <p>GymLock ("the app") is an Android application that helps you stay productive by locking selected apps until you complete physical exercise (push-ups or steps). This policy explains what data the app accesses and how it is handled.</p>
 
   <h2>1. Data We Collect</h2>
-  <p><strong>We do not collect your name, email, contacts, location, or camera images.</strong> Workout and app-lock data is stored locally on your device and never leaves it. The only data sent off your device is the purchase information needed for the optional GymLock Pro subscription (see section 4).</p>
+  <p><strong>We do not collect your name, email, contacts, location, or camera images.</strong> Workout and app-lock data is stored only on your device. We do not send it to ourselves or anyone else. The third-party services in section 4 receive limited technical and purchase data.</p>
 
   <h2>2. Permissions Used</h2>
   <ul>
     <li>
-      <strong>Accessibility Service</strong> — Used solely to detect which app is in the foreground so the app-lock feature can work. The accessibility service does not read screen content, passwords, or any text. It only observes app-switch events.
+      <strong>Accessibility Service</strong> — GymLock uses Android's AccessibilityService API to detect which app is open, including while GymLock is in the background. This is used only to show the exercise screen when you open an app you locked, and to count down your time while you use it. It accesses the package name of the open app. It does not read text, passwords, messages, or other screen content. The open app's name is checked on your device and is not saved, sent, or shared. It is used only after you agree in the app, and you can turn it off in Android Settings at any time.
     </li>
     <li>
       <strong>Camera</strong> — Used only during push-up sessions to run on-device pose detection (ML Kit). Camera frames are processed in real time on your device and are never stored or transmitted.
     </li>
     <li>
-      <strong>Activity Recognition</strong> — Used to count steps via the device accelerometer during walking sessions. Step data is only stored locally as a time-bank balance.
+      <strong>Activity Recognition</strong> — Used to count steps via the device accelerometer during walking sessions. Your daily step count is stored only on your device.
     </li>
     <li>
       <strong>Foreground Service / Wake Lock</strong> — Used to keep step counting active while the screen is locked, so your progress is not lost when you pocket your phone.
@@ -94,12 +94,16 @@
     <li>List of apps you have chosen to lock</li>
     <li>Your current time-bank balance (in seconds)</li>
     <li>The date of the last daily bonus grant</li>
+    <li>Daily push-ups, steps, time earned, and total time spent in locked apps</li>
+    <li>Your body weight setting, used to estimate calories</li>
+    <li>Your app settings, including your Accessibility disclosure choice</li>
   </ul>
-  <p>This data never leaves your device. There are no user accounts and no analytics.</p>
+  <p>GymLock keeps this data in Android's private app storage, does not send it off your device, and excludes it from Android backup. There are no user accounts.</p>
+  <p><strong>Retention and deletion:</strong> this data stays on your device until you delete it. To delete it, clear GymLock's storage in Android Settings or uninstall the app. To ask for deletion of subscription data held by RevenueCat, email us at the address in section 7.</p>
 
   <h2>4. Third-Party Services</h2>
-  <p>The app uses <strong>Google ML Kit Pose Detection</strong> (bundled, runs fully offline) for push-up counting. No data is sent to Google during pose detection. See <a href="https://developers.google.com/ml-kit/terms" target="_blank">ML Kit Terms of Service</a> for more information.</p>
-  <p>Subscriptions are processed by <strong>Google Play Billing</strong> and managed through <strong>RevenueCat</strong>. When you open the subscription screen or buy GymLock Pro, RevenueCat receives an anonymous app user ID, your purchase and subscription status, and basic device information (such as OS version and country) so it can verify your purchase and unlock Pro. We never receive your payment card details. See the <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a> and <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</p>
+  <p>The app uses <strong>Google ML Kit Pose Detection</strong> (bundled) for push-up counting. Camera images are processed on your device and are not sent to Google. ML Kit may send Google technical data, such as device model, OS version, app version, a per-installation identifier, performance metrics, and error codes, for diagnostics and usage analytics. This data is encrypted in transit. See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank">ML Kit data disclosure</a> and <a href="https://developers.google.com/ml-kit/terms" target="_blank">ML Kit Terms of Service</a> for more information.</p>
+  <p>Subscriptions are processed by <strong>Google Play Billing</strong> and managed through <strong>RevenueCat</strong>. RevenueCat is contacted when you open the app, to check whether you have Pro. It receives an anonymous app user ID, your purchase and subscription status, and basic device information (such as OS version and country, estimated from your IP address) so it can verify your purchase, unlock Pro, and provide us with subscription analytics. This data is encrypted in transit. We never receive your payment card details. See the <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a> and <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</p>
 
   <h2>5. Children's Privacy</h2>
   <p>GymLock is not directed at children under 13. We do not knowingly collect any data from children.</p>
